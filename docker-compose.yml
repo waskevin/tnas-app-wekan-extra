@@ -1,0 +1,15 @@
+services:
+  app:
+    image: wekanteam/wekan:v13.39
+    ports:
+      - "8080:8080"
+    environment:
+      PORT: "8080"
+      ROOT_URL: "http://localhost:8080"
+      WEKAN_DB: "ferretdb"
+      MONGO_URL: "mongodb://127.0.0.1:27017/wekan"
+      FERRETDB_STATE_DIR: "/data/ferretdb"
+      FERRETDB_SQLITE_URL: "file:/data/sqlite/"
+    volumes:
+      - ./app-data:/data
+    restart: unless-stopped
