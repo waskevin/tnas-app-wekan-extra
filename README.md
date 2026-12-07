@@ -10,3 +10,5 @@ Offline-prepared dual-architecture materials for `linux/amd64` and `linux/arm64`
 - Security: no privileged mode, host network, Docker Socket, or sensitive host-directory mount is used. Change `ROOT_URL` to the actual NAS URL before using invitation or password-reset links.
 - Real NAS evidence: `publish/extra100-wekan-runtime-20261203c.json`
 - Submission status: offline_only_not_submitted
+- App IDs: `wekan-extra-tnas`, `wekan-extra-tnas-arm64`
+- Package version: `1.0.1`
